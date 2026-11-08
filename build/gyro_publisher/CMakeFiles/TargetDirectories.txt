@@ -1,9 +1,0 @@
-/home/aan/simulasi-2027_ws/build/gyro_publisher/CMakeFiles/uninstall.dir
-/home/aan/simulasi-2027_ws/build/gyro_publisher/CMakeFiles/gyro_publisher_uninstall.dir
-/home/aan/simulasi-2027_ws/build/gyro_publisher/CMakeFiles/test.dir
-/home/aan/simulasi-2027_ws/build/gyro_publisher/CMakeFiles/edit_cache.dir
-/home/aan/simulasi-2027_ws/build/gyro_publisher/CMakeFiles/rebuild_cache.dir
-/home/aan/simulasi-2027_ws/build/gyro_publisher/CMakeFiles/list_install_components.dir
-/home/aan/simulasi-2027_ws/build/gyro_publisher/CMakeFiles/install.dir
-/home/aan/simulasi-2027_ws/build/gyro_publisher/CMakeFiles/install/local.dir
-/home/aan/simulasi-2027_ws/build/gyro_publisher/CMakeFiles/install/strip.dir
