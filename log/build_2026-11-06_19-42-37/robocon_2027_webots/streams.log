@@ -1,0 +1,24 @@
+[0.881s] Invoking command in '/home/aan/simulasi-2027_ws_copy/src/itsr_simulasi-2027/robocon_2027_webots': PYTHONPATH=/home/aan/simulasi-2027_ws_copy/build/robocon_2027_webots/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aan/simulasi-2027_ws_copy/install/robocon_2027_webots/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/robocon_2027_webots build --build-base /home/aan/simulasi-2027_ws_copy/build/robocon_2027_webots/build install --record /home/aan/simulasi-2027_ws_copy/build/robocon_2027_webots/install.log --install-scripts $base/lib/robocon_2027_webots --single-version-externally-managed install_data
+[1.137s] running egg_info
+[1.138s] writing ../../../build/robocon_2027_webots/robocon_2027_webots.egg-info/PKG-INFO
+[1.141s] writing dependency_links to ../../../build/robocon_2027_webots/robocon_2027_webots.egg-info/dependency_links.txt
+[1.141s] writing entry points to ../../../build/robocon_2027_webots/robocon_2027_webots.egg-info/entry_points.txt
+[1.141s] writing requirements to ../../../build/robocon_2027_webots/robocon_2027_webots.egg-info/requires.txt
+[1.141s] writing top-level names to ../../../build/robocon_2027_webots/robocon_2027_webots.egg-info/top_level.txt
+[1.144s] reading manifest file '../../../build/robocon_2027_webots/robocon_2027_webots.egg-info/SOURCES.txt'
+[1.145s] writing manifest file '../../../build/robocon_2027_webots/robocon_2027_webots.egg-info/SOURCES.txt'
+[1.146s] running build
+[1.146s] running build_py
+[1.146s] copying robocon_2027_webots/tr_webots_driver.py -> /home/aan/simulasi-2027_ws_copy/build/robocon_2027_webots/build/lib/robocon_2027_webots
+[1.146s] running install
+[1.147s] running install_lib
+[1.148s] copying /home/aan/simulasi-2027_ws_copy/build/robocon_2027_webots/build/lib/robocon_2027_webots/tr_webots_driver.py -> /home/aan/simulasi-2027_ws_copy/install/robocon_2027_webots/lib/python3.10/site-packages/robocon_2027_webots
+[1.149s] byte-compiling /home/aan/simulasi-2027_ws_copy/install/robocon_2027_webots/lib/python3.10/site-packages/robocon_2027_webots/tr_webots_driver.py to tr_webots_driver.cpython-310.pyc
+[1.151s] running install_data
+[1.152s] running install_egg_info
+[1.154s] removing '/home/aan/simulasi-2027_ws_copy/install/robocon_2027_webots/lib/python3.10/site-packages/robocon_2027_webots-0.0.0-py3.10.egg-info' (and everything under it)
+[1.154s] Copying ../../../build/robocon_2027_webots/robocon_2027_webots.egg-info to /home/aan/simulasi-2027_ws_copy/install/robocon_2027_webots/lib/python3.10/site-packages/robocon_2027_webots-0.0.0-py3.10.egg-info
+[1.155s] running install_scripts
+[1.178s] Installing tr_webots_driver script to /home/aan/simulasi-2027_ws_copy/install/robocon_2027_webots/lib/robocon_2027_webots
+[1.178s] writing list of installed files to '/home/aan/simulasi-2027_ws_copy/build/robocon_2027_webots/install.log'
+[1.229s] Invoked command in '/home/aan/simulasi-2027_ws_copy/src/itsr_simulasi-2027/robocon_2027_webots' returned '0': PYTHONPATH=/home/aan/simulasi-2027_ws_copy/build/robocon_2027_webots/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aan/simulasi-2027_ws_copy/install/robocon_2027_webots/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/robocon_2027_webots build --build-base /home/aan/simulasi-2027_ws_copy/build/robocon_2027_webots/build install --record /home/aan/simulasi-2027_ws_copy/build/robocon_2027_webots/install.log --install-scripts $base/lib/robocon_2027_webots --single-version-externally-managed install_data

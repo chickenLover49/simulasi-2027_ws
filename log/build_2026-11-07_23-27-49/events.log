@@ -1,0 +1,215 @@
+[0.000000] (-) TimerEvent: {}
+[0.000590] (-) JobUnselected: {'identifier': 'robocon_2027_description'}
+[0.001277] (-) JobUnselected: {'identifier': 'robocon_2027_webots'}
+[0.001357] (tr_controller) JobQueued: {'identifier': 'tr_controller', 'dependencies': OrderedDict()}
+[0.001384] (tr_controller) JobStarted: {'identifier': 'tr_controller'}
+[0.033482] (tr_controller) JobProgress: {'identifier': 'tr_controller', 'progress': 'cmake'}
+[0.035470] (tr_controller) JobProgress: {'identifier': 'tr_controller', 'progress': 'build'}
+[0.036593] (tr_controller) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/aan/simulasi-2027_ws/build/tr_controller', '--', '-j8', '-l8'], 'cwd': '/home/aan/simulasi-2027_ws/build/tr_controller', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('EGL_PLATFORM', 'wayland'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('RUBBER_DUCK_AGENT', 'true'), ('AI_AGENT', 'github_copilot_vscode_agent'), ('USER', 'aan'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', ''), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aan'), ('CHROME_DESKTOP', 'com.microsoft.VSCode.desktop'), ('GIT_CONFIG_COUNT', '3'), ('DESKTOP_SESSION', 'ubuntu'), ('COPILOT_CLI_RUN_AS_NODE', '1'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/com.microsoft.VSCode.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('MANAGERPID', '925'), ('COPILOT_CLI', '1'), ('SYSTEMD_EXEC_PID', '1064'), ('IM_CONFIG_CHECK_ENV', '1'), ('SSH_ASKPASS', ''), ('ANTHROPIC_ADVISOR', 'false'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4181'), ('COPILOT_HOME', '/home/aan/.copilot'), ('GIT_OPTIONAL_LOCKS', '0'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/aan/ros2_ws/install'), ('GCM_INTERACTIVE', 'Never'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aan'), ('JOURNAL_STREAM', '8:9956'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('SKILL_CHAR_BUDGET', '30000'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aan'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('GIT_CONFIG_VALUE_0', 'explicit'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/share/code/resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/linux-x64'), ('SESSION_MANAGER', 'local/aan-HP-Laptop-14-em0xxx:@/tmp/.ICE-unix/1042,unix/aan-HP-Laptop-14-em0xxx:/tmp/.ICE-unix/1042'), ('INVOCATION_ID', '064c778bbe12458594a58e7191048340'), ('GIT_CONFIG_VALUE_1', 'never'), ('CLAUDE_CODE_DISABLE_PRECOMPACT_SKIP', '1'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('GIT_CONFIG_VALUE_2', ''), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.DIGUX3'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aan/ros2_ws/install/turtle_draw:/home/aan/ros2_ws/install/turtle_control:/home/aan/ros2_ws/install/my_robot_description:/home/aan/ros2_ws/install/cpp_pubsub:/opt/ros/humble'), ('COPILOT_AGENT_SESSION_ID', '66747666-a764-4b5f-a4db-448ce9e46152'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('COPILOT_RUNTIME_PROCESS_FILE_LOGGING', '1'), ('GIT_TERMINAL_PROMPT', '0'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('GIT_CONFIG_KEY_0', 'safe.bareRepository'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GIT_CONFIG_KEY_1', 'credential.interactive'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('GIT_CONFIG_KEY_2', 'core.fsmonitor'), ('COPILOT_MCP_APPS', 'true'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aan/simulasi-2027_ws/build/tr_controller'), ('AUTO_APPROVAL', 'true'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('COPILOT_ENABLE_BUILTIN_GITHUB_MCP', 'true'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('COPILOT_CLI_ENABLED_FEATURE_FLAGS', 'SHELL_SPAWN_BACKEND'), ('CMAKE_PREFIX_PATH', '/home/aan/ros2_ws/install/turtle_draw:/home/aan/ros2_ws/install/turtle_control:/home/aan/ros2_ws/install/my_robot_description:/home/aan/ros2_ws/install/cpp_pubsub:/opt/ros/humble')]), 'shell': False}
+[0.098927] (-) TimerEvent: {}
+[0.199882] (-) TimerEvent: {}
+[0.210045] (tr_controller) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target global_controller\n'}
+[0.243061] (tr_controller) StdoutLine: {'line': b'[ 75%] Built target controller\n'}
+[0.243851] (tr_controller) StdoutLine: {'line': b'[ 75%] Building CXX object CMakeFiles/global_controller.dir/src/tr_controller_global.cpp.o\n'}
+[0.300131] (-) TimerEvent: {}
+[0.402921] (-) TimerEvent: {}
+[0.503235] (-) TimerEvent: {}
+[0.603557] (-) TimerEvent: {}
+[0.704007] (-) TimerEvent: {}
+[0.804383] (-) TimerEvent: {}
+[0.904652] (-) TimerEvent: {}
+[1.005044] (-) TimerEvent: {}
+[1.105497] (-) TimerEvent: {}
+[1.205815] (-) TimerEvent: {}
+[1.306095] (-) TimerEvent: {}
+[1.406366] (-) TimerEvent: {}
+[1.506678] (-) TimerEvent: {}
+[1.606983] (-) TimerEvent: {}
+[1.707302] (-) TimerEvent: {}
+[1.807649] (-) TimerEvent: {}
+[1.908188] (-) TimerEvent: {}
+[2.009403] (-) TimerEvent: {}
+[2.110077] (-) TimerEvent: {}
+[2.210343] (-) TimerEvent: {}
+[2.310593] (-) TimerEvent: {}
+[2.410915] (-) TimerEvent: {}
+[2.511306] (-) TimerEvent: {}
+[2.612149] (-) TimerEvent: {}
+[2.712626] (-) TimerEvent: {}
+[2.812905] (-) TimerEvent: {}
+[2.913292] (-) TimerEvent: {}
+[3.013598] (-) TimerEvent: {}
+[3.114086] (-) TimerEvent: {}
+[3.214452] (-) TimerEvent: {}
+[3.314734] (-) TimerEvent: {}
+[3.415035] (-) TimerEvent: {}
+[3.515555] (-) TimerEvent: {}
+[3.615938] (-) TimerEvent: {}
+[3.716994] (-) TimerEvent: {}
+[3.817443] (-) TimerEvent: {}
+[3.917891] (-) TimerEvent: {}
+[4.018310] (-) TimerEvent: {}
+[4.118830] (-) TimerEvent: {}
+[4.219538] (-) TimerEvent: {}
+[4.319837] (-) TimerEvent: {}
+[4.420290] (-) TimerEvent: {}
+[4.520818] (-) TimerEvent: {}
+[4.621171] (-) TimerEvent: {}
+[4.721484] (-) TimerEvent: {}
+[4.821778] (-) TimerEvent: {}
+[4.922157] (-) TimerEvent: {}
+[5.022429] (-) TimerEvent: {}
+[5.122681] (-) TimerEvent: {}
+[5.222999] (-) TimerEvent: {}
+[5.323263] (-) TimerEvent: {}
+[5.423540] (-) TimerEvent: {}
+[5.523898] (-) TimerEvent: {}
+[5.624390] (-) TimerEvent: {}
+[5.724723] (-) TimerEvent: {}
+[5.824986] (-) TimerEvent: {}
+[5.925366] (-) TimerEvent: {}
+[6.025662] (-) TimerEvent: {}
+[6.125968] (-) TimerEvent: {}
+[6.226255] (-) TimerEvent: {}
+[6.326518] (-) TimerEvent: {}
+[6.426752] (-) TimerEvent: {}
+[6.527130] (-) TimerEvent: {}
+[6.627459] (-) TimerEvent: {}
+[6.727757] (-) TimerEvent: {}
+[6.828279] (-) TimerEvent: {}
+[6.928841] (-) TimerEvent: {}
+[7.029642] (-) TimerEvent: {}
+[7.130838] (-) TimerEvent: {}
+[7.231585] (-) TimerEvent: {}
+[7.332416] (-) TimerEvent: {}
+[7.432847] (-) TimerEvent: {}
+[7.533156] (-) TimerEvent: {}
+[7.633966] (-) TimerEvent: {}
+[7.734430] (-) TimerEvent: {}
+[7.834769] (-) TimerEvent: {}
+[7.935060] (-) TimerEvent: {}
+[8.035354] (-) TimerEvent: {}
+[8.135622] (-) TimerEvent: {}
+[8.235903] (-) TimerEvent: {}
+[8.336196] (-) TimerEvent: {}
+[8.436553] (-) TimerEvent: {}
+[8.536854] (-) TimerEvent: {}
+[8.637193] (-) TimerEvent: {}
+[8.737530] (-) TimerEvent: {}
+[8.838047] (-) TimerEvent: {}
+[8.938559] (-) TimerEvent: {}
+[9.038901] (-) TimerEvent: {}
+[9.139403] (-) TimerEvent: {}
+[9.239911] (-) TimerEvent: {}
+[9.340226] (-) TimerEvent: {}
+[9.440540] (-) TimerEvent: {}
+[9.540898] (-) TimerEvent: {}
+[9.641900] (-) TimerEvent: {}
+[9.742383] (-) TimerEvent: {}
+[9.842791] (-) TimerEvent: {}
+[9.944696] (-) TimerEvent: {}
+[10.045175] (-) TimerEvent: {}
+[10.145622] (-) TimerEvent: {}
+[10.245994] (-) TimerEvent: {}
+[10.346473] (-) TimerEvent: {}
+[10.446905] (-) TimerEvent: {}
+[10.547402] (-) TimerEvent: {}
+[10.648541] (-) TimerEvent: {}
+[10.748934] (-) TimerEvent: {}
+[10.851973] (-) TimerEvent: {}
+[10.952500] (-) TimerEvent: {}
+[11.052909] (-) TimerEvent: {}
+[11.153262] (-) TimerEvent: {}
+[11.253590] (-) TimerEvent: {}
+[11.353891] (-) TimerEvent: {}
+[11.454168] (-) TimerEvent: {}
+[11.554428] (-) TimerEvent: {}
+[11.654673] (-) TimerEvent: {}
+[11.754931] (-) TimerEvent: {}
+[11.855294] (-) TimerEvent: {}
+[11.955611] (-) TimerEvent: {}
+[12.055887] (-) TimerEvent: {}
+[12.156137] (-) TimerEvent: {}
+[12.256424] (-) TimerEvent: {}
+[12.356871] (-) TimerEvent: {}
+[12.457389] (-) TimerEvent: {}
+[12.558097] (-) TimerEvent: {}
+[12.658497] (-) TimerEvent: {}
+[12.759348] (-) TimerEvent: {}
+[12.860019] (-) TimerEvent: {}
+[12.960415] (-) TimerEvent: {}
+[13.060771] (-) TimerEvent: {}
+[13.161084] (-) TimerEvent: {}
+[13.261394] (-) TimerEvent: {}
+[13.361696] (-) TimerEvent: {}
+[13.462061] (-) TimerEvent: {}
+[13.562504] (-) TimerEvent: {}
+[13.662852] (-) TimerEvent: {}
+[13.763123] (-) TimerEvent: {}
+[13.863401] (-) TimerEvent: {}
+[13.963682] (-) TimerEvent: {}
+[14.063997] (-) TimerEvent: {}
+[14.164264] (-) TimerEvent: {}
+[14.264658] (-) TimerEvent: {}
+[14.365142] (-) TimerEvent: {}
+[14.465548] (-) TimerEvent: {}
+[14.565958] (-) TimerEvent: {}
+[14.666212] (-) TimerEvent: {}
+[14.766459] (-) TimerEvent: {}
+[14.866752] (-) TimerEvent: {}
+[14.967147] (-) TimerEvent: {}
+[15.067381] (-) TimerEvent: {}
+[15.167617] (-) TimerEvent: {}
+[15.267925] (-) TimerEvent: {}
+[15.368203] (-) TimerEvent: {}
+[15.468451] (-) TimerEvent: {}
+[15.568709] (-) TimerEvent: {}
+[15.668975] (-) TimerEvent: {}
+[15.769255] (-) TimerEvent: {}
+[15.869621] (-) TimerEvent: {}
+[15.970109] (-) TimerEvent: {}
+[16.070410] (-) TimerEvent: {}
+[16.170733] (-) TimerEvent: {}
+[16.271987] (-) TimerEvent: {}
+[16.372446] (-) TimerEvent: {}
+[16.402298] (tr_controller) StdoutLine: {'line': b'[100%] Linking CXX executable global_controller\n'}
+[16.473040] (-) TimerEvent: {}
+[16.573693] (-) TimerEvent: {}
+[16.674019] (-) TimerEvent: {}
+[16.776168] (-) TimerEvent: {}
+[16.876614] (-) TimerEvent: {}
+[16.977085] (-) TimerEvent: {}
+[17.079993] (-) TimerEvent: {}
+[17.182006] (-) TimerEvent: {}
+[17.282502] (-) TimerEvent: {}
+[17.383153] (-) TimerEvent: {}
+[17.483474] (-) TimerEvent: {}
+[17.583855] (-) TimerEvent: {}
+[17.684296] (-) TimerEvent: {}
+[17.720948] (tr_controller) StdoutLine: {'line': b'[100%] Built target global_controller\n'}
+[17.745856] (tr_controller) CommandEnded: {'returncode': 0}
+[17.747457] (tr_controller) JobProgress: {'identifier': 'tr_controller', 'progress': 'install'}
+[17.766154] (tr_controller) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/aan/simulasi-2027_ws/build/tr_controller'], 'cwd': '/home/aan/simulasi-2027_ws/build/tr_controller', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('EGL_PLATFORM', 'wayland'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('RUBBER_DUCK_AGENT', 'true'), ('AI_AGENT', 'github_copilot_vscode_agent'), ('USER', 'aan'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', ''), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aan'), ('CHROME_DESKTOP', 'com.microsoft.VSCode.desktop'), ('GIT_CONFIG_COUNT', '3'), ('DESKTOP_SESSION', 'ubuntu'), ('COPILOT_CLI_RUN_AS_NODE', '1'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/com.microsoft.VSCode.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('MANAGERPID', '925'), ('COPILOT_CLI', '1'), ('SYSTEMD_EXEC_PID', '1064'), ('IM_CONFIG_CHECK_ENV', '1'), ('SSH_ASKPASS', ''), ('ANTHROPIC_ADVISOR', 'false'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4181'), ('COPILOT_HOME', '/home/aan/.copilot'), ('GIT_OPTIONAL_LOCKS', '0'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/aan/ros2_ws/install'), ('GCM_INTERACTIVE', 'Never'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aan'), ('JOURNAL_STREAM', '8:9956'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('SKILL_CHAR_BUDGET', '30000'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aan'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('GIT_CONFIG_VALUE_0', 'explicit'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/share/code/resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/linux-x64'), ('SESSION_MANAGER', 'local/aan-HP-Laptop-14-em0xxx:@/tmp/.ICE-unix/1042,unix/aan-HP-Laptop-14-em0xxx:/tmp/.ICE-unix/1042'), ('INVOCATION_ID', '064c778bbe12458594a58e7191048340'), ('GIT_CONFIG_VALUE_1', 'never'), ('CLAUDE_CODE_DISABLE_PRECOMPACT_SKIP', '1'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('GIT_CONFIG_VALUE_2', ''), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.DIGUX3'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aan/ros2_ws/install/turtle_draw:/home/aan/ros2_ws/install/turtle_control:/home/aan/ros2_ws/install/my_robot_description:/home/aan/ros2_ws/install/cpp_pubsub:/opt/ros/humble'), ('COPILOT_AGENT_SESSION_ID', '66747666-a764-4b5f-a4db-448ce9e46152'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('COPILOT_RUNTIME_PROCESS_FILE_LOGGING', '1'), ('GIT_TERMINAL_PROMPT', '0'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('GIT_CONFIG_KEY_0', 'safe.bareRepository'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GIT_CONFIG_KEY_1', 'credential.interactive'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('GIT_CONFIG_KEY_2', 'core.fsmonitor'), ('COPILOT_MCP_APPS', 'true'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aan/simulasi-2027_ws/build/tr_controller'), ('AUTO_APPROVAL', 'true'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('COPILOT_ENABLE_BUILTIN_GITHUB_MCP', 'true'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('COPILOT_CLI_ENABLED_FEATURE_FLAGS', 'SHELL_SPAWN_BACKEND'), ('CMAKE_PREFIX_PATH', '/home/aan/ros2_ws/install/turtle_draw:/home/aan/ros2_ws/install/turtle_control:/home/aan/ros2_ws/install/my_robot_description:/home/aan/ros2_ws/install/cpp_pubsub:/opt/ros/humble')]), 'shell': False}
+[17.778718] (tr_controller) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[17.781573] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/lib/tr_controller/controller\n'}
+[17.782313] (tr_controller) StdoutLine: {'line': b'-- Installing: /home/aan/simulasi-2027_ws/install/tr_controller/lib/tr_controller/global_controller\n'}
+[17.784394] (-) TimerEvent: {}
+[17.790542] (tr_controller) StdoutLine: {'line': b'-- Set runtime path of "/home/aan/simulasi-2027_ws/install/tr_controller/lib/tr_controller/global_controller" to ""\n'}
+[17.792767] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/ament_index/resource_index/package_run_dependencies/tr_controller\n'}
+[17.793517] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/ament_index/resource_index/parent_prefix_path/tr_controller\n'}
+[17.794202] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/environment/ament_prefix_path.sh\n'}
+[17.794676] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/environment/ament_prefix_path.dsv\n'}
+[17.794772] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/environment/path.sh\n'}
+[17.795212] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/environment/path.dsv\n'}
+[17.795566] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/local_setup.bash\n'}
+[17.796522] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/local_setup.sh\n'}
+[17.796901] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/local_setup.zsh\n'}
+[17.797044] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/local_setup.dsv\n'}
+[17.797125] (tr_controller) StdoutLine: {'line': b'-- Installing: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/package.dsv\n'}
+[17.797940] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/ament_index/resource_index/packages/tr_controller\n'}
+[17.798375] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/cmake/tr_controllerConfig.cmake\n'}
+[17.798506] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/cmake/tr_controllerConfig-version.cmake\n'}
+[17.798581] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/package.xml\n'}
+[17.801907] (tr_controller) CommandEnded: {'returncode': 0}
+[17.854160] (tr_controller) JobEnded: {'identifier': 'tr_controller', 'rc': 0}
+[17.855478] (-) EventReactorShutdown: {}
