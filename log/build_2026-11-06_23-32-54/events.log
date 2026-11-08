@@ -1,0 +1,213 @@
+[0.000000] (-) TimerEvent: {}
+[0.000854] (robocon_2027_description) JobQueued: {'identifier': 'robocon_2027_description', 'dependencies': OrderedDict()}
+[0.000981] (robocon_2027_webots) JobQueued: {'identifier': 'robocon_2027_webots', 'dependencies': OrderedDict()}
+[0.000999] (tr_controller) JobQueued: {'identifier': 'tr_controller', 'dependencies': OrderedDict()}
+[0.001015] (robocon_2027_description) JobStarted: {'identifier': 'robocon_2027_description'}
+[0.008471] (robocon_2027_webots) JobStarted: {'identifier': 'robocon_2027_webots'}
+[0.020752] (tr_controller) JobStarted: {'identifier': 'tr_controller'}
+[0.028530] (robocon_2027_description) JobProgress: {'identifier': 'robocon_2027_description', 'progress': 'cmake'}
+[0.029526] (robocon_2027_description) JobProgress: {'identifier': 'robocon_2027_description', 'progress': 'build'}
+[0.031541] (robocon_2027_description) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/aan/simulasi-2027_ws/build/robocon_2027_description', '--', '-j8', '-l8'], 'cwd': '/home/aan/simulasi-2027_ws/build/robocon_2027_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aan'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aan'), ('OLDPWD', '/home/aan'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1389'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/aan/simulasi-2027_ws/install:/home/aan/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aan'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/aan-HP-Laptop-14-em0xxx:@/tmp/.ICE-unix/1370,unix/aan-HP-Laptop-14-em0xxx:/tmp/.ICE-unix/1370'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/efe82c22_1141_4782_b061_40f5acbfc1d6'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.93'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aan/simulasi-2027_ws/install/tr_controller:/home/aan/simulasi-2027_ws/install/robocon_2027_webots:/home/aan/simulasi-2027_ws/install/robocon_2027_description:/home/aan/ros2_ws/install/turtle_draw:/home/aan/ros2_ws/install/turtle_control:/home/aan/ros2_ws/install/my_robot_description:/home/aan/ros2_ws/install/cpp_pubsub:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aan/simulasi-2027_ws/build/robocon_2027_description'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/aan/simulasi-2027_ws/install/robocon_2027_webots/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aan/simulasi-2027_ws/install/tr_controller:/home/aan/simulasi-2027_ws/install/robocon_2027_description:/home/aan/ros2_ws/install/turtle_draw:/home/aan/ros2_ws/install/turtle_control:/home/aan/ros2_ws/install/my_robot_description:/home/aan/ros2_ws/install/cpp_pubsub:/home/aan/simulasi-2027_ws/install/robocon_2027_webots:/opt/ros/humble')]), 'shell': False}
+[0.099720] (-) TimerEvent: {}
+[0.200460] (-) TimerEvent: {}
+[0.300846] (-) TimerEvent: {}
+[0.387829] (tr_controller) JobProgress: {'identifier': 'tr_controller', 'progress': 'cmake'}
+[0.388925] (tr_controller) JobProgress: {'identifier': 'tr_controller', 'progress': 'build'}
+[0.389509] (tr_controller) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/aan/simulasi-2027_ws/build/tr_controller', '--', '-j8', '-l8'], 'cwd': '/home/aan/simulasi-2027_ws/build/tr_controller', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aan'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aan'), ('OLDPWD', '/home/aan'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1389'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/aan/simulasi-2027_ws/install:/home/aan/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aan'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/aan-HP-Laptop-14-em0xxx:@/tmp/.ICE-unix/1370,unix/aan-HP-Laptop-14-em0xxx:/tmp/.ICE-unix/1370'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/efe82c22_1141_4782_b061_40f5acbfc1d6'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.93'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aan/simulasi-2027_ws/install/tr_controller:/home/aan/simulasi-2027_ws/install/robocon_2027_webots:/home/aan/simulasi-2027_ws/install/robocon_2027_description:/home/aan/ros2_ws/install/turtle_draw:/home/aan/ros2_ws/install/turtle_control:/home/aan/ros2_ws/install/my_robot_description:/home/aan/ros2_ws/install/cpp_pubsub:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aan/simulasi-2027_ws/build/tr_controller'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/aan/simulasi-2027_ws/install/robocon_2027_webots/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aan/simulasi-2027_ws/install/tr_controller:/home/aan/simulasi-2027_ws/install/robocon_2027_description:/home/aan/ros2_ws/install/turtle_draw:/home/aan/ros2_ws/install/turtle_control:/home/aan/ros2_ws/install/my_robot_description:/home/aan/ros2_ws/install/cpp_pubsub:/home/aan/simulasi-2027_ws/install/robocon_2027_webots:/opt/ros/humble')]), 'shell': False}
+[0.394474] (robocon_2027_description) CommandEnded: {'returncode': 0}
+[0.397126] (robocon_2027_description) JobProgress: {'identifier': 'robocon_2027_description', 'progress': 'install'}
+[0.401030] (-) TimerEvent: {}
+[0.409299] (robocon_2027_description) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/aan/simulasi-2027_ws/build/robocon_2027_description'], 'cwd': '/home/aan/simulasi-2027_ws/build/robocon_2027_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aan'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aan'), ('OLDPWD', '/home/aan'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1389'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/aan/simulasi-2027_ws/install:/home/aan/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aan'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/aan-HP-Laptop-14-em0xxx:@/tmp/.ICE-unix/1370,unix/aan-HP-Laptop-14-em0xxx:/tmp/.ICE-unix/1370'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/efe82c22_1141_4782_b061_40f5acbfc1d6'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.93'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aan/simulasi-2027_ws/install/tr_controller:/home/aan/simulasi-2027_ws/install/robocon_2027_webots:/home/aan/simulasi-2027_ws/install/robocon_2027_description:/home/aan/ros2_ws/install/turtle_draw:/home/aan/ros2_ws/install/turtle_control:/home/aan/ros2_ws/install/my_robot_description:/home/aan/ros2_ws/install/cpp_pubsub:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aan/simulasi-2027_ws/build/robocon_2027_description'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/aan/simulasi-2027_ws/install/robocon_2027_webots/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aan/simulasi-2027_ws/install/tr_controller:/home/aan/simulasi-2027_ws/install/robocon_2027_description:/home/aan/ros2_ws/install/turtle_draw:/home/aan/ros2_ws/install/turtle_control:/home/aan/ros2_ws/install/my_robot_description:/home/aan/ros2_ws/install/cpp_pubsub:/home/aan/simulasi-2027_ws/install/robocon_2027_webots:/opt/ros/humble')]), 'shell': False}
+[0.425152] (robocon_2027_description) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.426436] (robocon_2027_description) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/robocon_2027_description/share/robocon_2027_description/launch\n'}
+[0.426554] (robocon_2027_description) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/robocon_2027_description/share/robocon_2027_description/launch/display.launch.py\n'}
+[0.426628] (robocon_2027_description) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/robocon_2027_description/share/robocon_2027_description/rviz\n'}
+[0.426869] (robocon_2027_description) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/robocon_2027_description/share/robocon_2027_description/rviz/tr_robot.rviz\n'}
+[0.426959] (robocon_2027_description) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/robocon_2027_description/share/robocon_2027_description/rviz/tr_robot_sim.rviz\n'}
+[0.427069] (robocon_2027_description) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/robocon_2027_description/share/robocon_2027_description/urdf\n'}
+[0.427241] (robocon_2027_description) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/robocon_2027_description/share/robocon_2027_description/urdf/tr.urdf.xacro\n'}
+[0.427417] (robocon_2027_description) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/robocon_2027_description/share/ament_index/resource_index/package_run_dependencies/robocon_2027_description\n'}
+[0.430114] (robocon_2027_description) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/robocon_2027_description/share/ament_index/resource_index/parent_prefix_path/robocon_2027_description\n'}
+[0.430791] (robocon_2027_description) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/robocon_2027_description/share/robocon_2027_description/environment/ament_prefix_path.sh\n'}
+[0.431277] (robocon_2027_description) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/robocon_2027_description/share/robocon_2027_description/environment/ament_prefix_path.dsv\n'}
+[0.433137] (robocon_2027_description) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/robocon_2027_description/share/robocon_2027_description/environment/path.sh\n'}
+[0.433266] (robocon_2027_description) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/robocon_2027_description/share/robocon_2027_description/environment/path.dsv\n'}
+[0.433365] (robocon_2027_description) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/robocon_2027_description/share/robocon_2027_description/local_setup.bash\n'}
+[0.433447] (robocon_2027_description) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/robocon_2027_description/share/robocon_2027_description/local_setup.sh\n'}
+[0.433520] (robocon_2027_description) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/robocon_2027_description/share/robocon_2027_description/local_setup.zsh\n'}
+[0.433587] (robocon_2027_description) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/robocon_2027_description/share/robocon_2027_description/local_setup.dsv\n'}
+[0.433682] (robocon_2027_description) StdoutLine: {'line': b'-- Installing: /home/aan/simulasi-2027_ws/install/robocon_2027_description/share/robocon_2027_description/package.dsv\n'}
+[0.433777] (robocon_2027_description) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/robocon_2027_description/share/ament_index/resource_index/packages/robocon_2027_description\n'}
+[0.434071] (robocon_2027_description) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/robocon_2027_description/share/robocon_2027_description/cmake/robocon_2027_descriptionConfig.cmake\n'}
+[0.434153] (robocon_2027_description) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/robocon_2027_description/share/robocon_2027_description/cmake/robocon_2027_descriptionConfig-version.cmake\n'}
+[0.434237] (robocon_2027_description) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/robocon_2027_description/share/robocon_2027_description/package.xml\n'}
+[0.434305] (robocon_2027_description) CommandEnded: {'returncode': 0}
+[0.464600] (robocon_2027_description) JobEnded: {'identifier': 'robocon_2027_description', 'rc': 0}
+[0.488328] (tr_controller) StdoutLine: {'line': b'[ 50%] Built target controller\n'}
+[0.493018] (tr_controller) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/global_controller.dir/src/tr_controller_global.cpp.o\x1b[0m\n'}
+[0.501132] (-) TimerEvent: {}
+[0.601595] (-) TimerEvent: {}
+[0.702104] (-) TimerEvent: {}
+[0.802657] (-) TimerEvent: {}
+[0.903270] (-) TimerEvent: {}
+[0.916265] (robocon_2027_webots) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../../build/robocon_2027_webots', 'build', '--build-base', '/home/aan/simulasi-2027_ws/build/robocon_2027_webots/build', 'install', '--record', '/home/aan/simulasi-2027_ws/build/robocon_2027_webots/install.log', '--install-scripts', '$base/lib/robocon_2027_webots', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/aan/simulasi-2027_ws/src/itsr_simulasi-2027/robocon_2027_webots', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aan'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aan'), ('OLDPWD', '/home/aan'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1389'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/aan/simulasi-2027_ws/install:/home/aan/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aan'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/aan-HP-Laptop-14-em0xxx:@/tmp/.ICE-unix/1370,unix/aan-HP-Laptop-14-em0xxx:/tmp/.ICE-unix/1370'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/efe82c22_1141_4782_b061_40f5acbfc1d6'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.93'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aan/simulasi-2027_ws/install/tr_controller:/home/aan/simulasi-2027_ws/install/robocon_2027_webots:/home/aan/simulasi-2027_ws/install/robocon_2027_description:/home/aan/ros2_ws/install/turtle_draw:/home/aan/ros2_ws/install/turtle_control:/home/aan/ros2_ws/install/my_robot_description:/home/aan/ros2_ws/install/cpp_pubsub:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aan/simulasi-2027_ws/build/robocon_2027_webots'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/aan/simulasi-2027_ws/build/robocon_2027_webots/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aan/simulasi-2027_ws/install/robocon_2027_webots/lib/python3.10/site-packages:/home/aan/simulasi-2027_ws/install/robocon_2027_webots/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aan/simulasi-2027_ws/install/tr_controller:/home/aan/simulasi-2027_ws/install/robocon_2027_description:/home/aan/ros2_ws/install/turtle_draw:/home/aan/ros2_ws/install/turtle_control:/home/aan/ros2_ws/install/my_robot_description:/home/aan/ros2_ws/install/cpp_pubsub')]), 'shell': False}
+[1.003337] (-) TimerEvent: {}
+[1.103754] (-) TimerEvent: {}
+[1.204201] (-) TimerEvent: {}
+[1.227369] (robocon_2027_webots) StdoutLine: {'line': b'running egg_info\n'}
+[1.229941] (robocon_2027_webots) StdoutLine: {'line': b'writing ../../../build/robocon_2027_webots/robocon_2027_webots.egg-info/PKG-INFO\n'}
+[1.230586] (robocon_2027_webots) StdoutLine: {'line': b'writing dependency_links to ../../../build/robocon_2027_webots/robocon_2027_webots.egg-info/dependency_links.txt\n'}
+[1.231749] (robocon_2027_webots) StdoutLine: {'line': b'writing entry points to ../../../build/robocon_2027_webots/robocon_2027_webots.egg-info/entry_points.txt\n'}
+[1.232532] (robocon_2027_webots) StdoutLine: {'line': b'writing requirements to ../../../build/robocon_2027_webots/robocon_2027_webots.egg-info/requires.txt\n'}
+[1.232814] (robocon_2027_webots) StdoutLine: {'line': b'writing top-level names to ../../../build/robocon_2027_webots/robocon_2027_webots.egg-info/top_level.txt\n'}
+[1.238197] (robocon_2027_webots) StdoutLine: {'line': b"reading manifest file '../../../build/robocon_2027_webots/robocon_2027_webots.egg-info/SOURCES.txt'\n"}
+[1.239314] (robocon_2027_webots) StdoutLine: {'line': b"writing manifest file '../../../build/robocon_2027_webots/robocon_2027_webots.egg-info/SOURCES.txt'\n"}
+[1.239582] (robocon_2027_webots) StdoutLine: {'line': b'running build\n'}
+[1.239716] (robocon_2027_webots) StdoutLine: {'line': b'running build_py\n'}
+[1.240076] (robocon_2027_webots) StdoutLine: {'line': b'running install\n'}
+[1.240548] (robocon_2027_webots) StdoutLine: {'line': b'running install_lib\n'}
+[1.242432] (robocon_2027_webots) StdoutLine: {'line': b'running install_data\n'}
+[1.243386] (robocon_2027_webots) StdoutLine: {'line': b'running install_egg_info\n'}
+[1.247007] (robocon_2027_webots) StdoutLine: {'line': b"removing '/home/aan/simulasi-2027_ws/install/robocon_2027_webots/lib/python3.10/site-packages/robocon_2027_webots-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[1.247474] (robocon_2027_webots) StdoutLine: {'line': b'Copying ../../../build/robocon_2027_webots/robocon_2027_webots.egg-info to /home/aan/simulasi-2027_ws/install/robocon_2027_webots/lib/python3.10/site-packages/robocon_2027_webots-0.0.0-py3.10.egg-info\n'}
+[1.248468] (robocon_2027_webots) StdoutLine: {'line': b'running install_scripts\n'}
+[1.275203] (robocon_2027_webots) StdoutLine: {'line': b'Installing tr_webots_driver script to /home/aan/simulasi-2027_ws/install/robocon_2027_webots/lib/robocon_2027_webots\n'}
+[1.275963] (robocon_2027_webots) StdoutLine: {'line': b"writing list of installed files to '/home/aan/simulasi-2027_ws/build/robocon_2027_webots/install.log'\n"}
+[1.304357] (-) TimerEvent: {}
+[1.353410] (robocon_2027_webots) CommandEnded: {'returncode': 0}
+[1.362581] (robocon_2027_webots) JobEnded: {'identifier': 'robocon_2027_webots', 'rc': 0}
+[1.404475] (-) TimerEvent: {}
+[1.504848] (-) TimerEvent: {}
+[1.605222] (-) TimerEvent: {}
+[1.705702] (-) TimerEvent: {}
+[1.806428] (-) TimerEvent: {}
+[1.906971] (-) TimerEvent: {}
+[2.007524] (-) TimerEvent: {}
+[2.107987] (-) TimerEvent: {}
+[2.208613] (-) TimerEvent: {}
+[2.309214] (-) TimerEvent: {}
+[2.409992] (-) TimerEvent: {}
+[2.510492] (-) TimerEvent: {}
+[2.610948] (-) TimerEvent: {}
+[2.711383] (-) TimerEvent: {}
+[2.811908] (-) TimerEvent: {}
+[2.912805] (-) TimerEvent: {}
+[3.013392] (-) TimerEvent: {}
+[3.114084] (-) TimerEvent: {}
+[3.214660] (-) TimerEvent: {}
+[3.315230] (-) TimerEvent: {}
+[3.415762] (-) TimerEvent: {}
+[3.516185] (-) TimerEvent: {}
+[3.616718] (-) TimerEvent: {}
+[3.717172] (-) TimerEvent: {}
+[3.817691] (-) TimerEvent: {}
+[3.918151] (-) TimerEvent: {}
+[4.018620] (-) TimerEvent: {}
+[4.119380] (-) TimerEvent: {}
+[4.219806] (-) TimerEvent: {}
+[4.320281] (-) TimerEvent: {}
+[4.420762] (-) TimerEvent: {}
+[4.521183] (-) TimerEvent: {}
+[4.621627] (-) TimerEvent: {}
+[4.722105] (-) TimerEvent: {}
+[4.822506] (-) TimerEvent: {}
+[4.923200] (-) TimerEvent: {}
+[5.023688] (-) TimerEvent: {}
+[5.124137] (-) TimerEvent: {}
+[5.224599] (-) TimerEvent: {}
+[5.325014] (-) TimerEvent: {}
+[5.425485] (-) TimerEvent: {}
+[5.525947] (-) TimerEvent: {}
+[5.626375] (-) TimerEvent: {}
+[5.726854] (-) TimerEvent: {}
+[5.827291] (-) TimerEvent: {}
+[5.927734] (-) TimerEvent: {}
+[6.028198] (-) TimerEvent: {}
+[6.128569] (-) TimerEvent: {}
+[6.228962] (-) TimerEvent: {}
+[6.329389] (-) TimerEvent: {}
+[6.429813] (-) TimerEvent: {}
+[6.530516] (-) TimerEvent: {}
+[6.631029] (-) TimerEvent: {}
+[6.731533] (-) TimerEvent: {}
+[6.831996] (-) TimerEvent: {}
+[6.932455] (-) TimerEvent: {}
+[7.032949] (-) TimerEvent: {}
+[7.133709] (-) TimerEvent: {}
+[7.234229] (-) TimerEvent: {}
+[7.334761] (-) TimerEvent: {}
+[7.435192] (-) TimerEvent: {}
+[7.535669] (-) TimerEvent: {}
+[7.636253] (-) TimerEvent: {}
+[7.736732] (-) TimerEvent: {}
+[7.837261] (-) TimerEvent: {}
+[7.937948] (-) TimerEvent: {}
+[8.038401] (-) TimerEvent: {}
+[8.138842] (-) TimerEvent: {}
+[8.239270] (-) TimerEvent: {}
+[8.339721] (-) TimerEvent: {}
+[8.440211] (-) TimerEvent: {}
+[8.540822] (-) TimerEvent: {}
+[8.641720] (-) TimerEvent: {}
+[8.742079] (-) TimerEvent: {}
+[8.842587] (-) TimerEvent: {}
+[8.943250] (-) TimerEvent: {}
+[9.043703] (-) TimerEvent: {}
+[9.144161] (-) TimerEvent: {}
+[9.244597] (-) TimerEvent: {}
+[9.345064] (-) TimerEvent: {}
+[9.445494] (-) TimerEvent: {}
+[9.545926] (-) TimerEvent: {}
+[9.646355] (-) TimerEvent: {}
+[9.746876] (-) TimerEvent: {}
+[9.847308] (-) TimerEvent: {}
+[9.947733] (-) TimerEvent: {}
+[10.048160] (-) TimerEvent: {}
+[10.148636] (-) TimerEvent: {}
+[10.249323] (-) TimerEvent: {}
+[10.349885] (-) TimerEvent: {}
+[10.450380] (-) TimerEvent: {}
+[10.550767] (-) TimerEvent: {}
+[10.651139] (-) TimerEvent: {}
+[10.751595] (-) TimerEvent: {}
+[10.852124] (-) TimerEvent: {}
+[10.952789] (-) TimerEvent: {}
+[11.053486] (-) TimerEvent: {}
+[11.153964] (-) TimerEvent: {}
+[11.254744] (-) TimerEvent: {}
+[11.355643] (-) TimerEvent: {}
+[11.456292] (-) TimerEvent: {}
+[11.457314] (tr_controller) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable global_controller\x1b[0m\n'}
+[11.556414] (-) TimerEvent: {}
+[11.657480] (-) TimerEvent: {}
+[11.758131] (-) TimerEvent: {}
+[11.858853] (-) TimerEvent: {}
+[11.959289] (-) TimerEvent: {}
+[12.059921] (-) TimerEvent: {}
+[12.102385] (tr_controller) StdoutLine: {'line': b'[100%] Built target global_controller\n'}
+[12.120449] (tr_controller) CommandEnded: {'returncode': 0}
+[12.121598] (tr_controller) JobProgress: {'identifier': 'tr_controller', 'progress': 'install'}
+[12.121917] (tr_controller) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/aan/simulasi-2027_ws/build/tr_controller'], 'cwd': '/home/aan/simulasi-2027_ws/build/tr_controller', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aan'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aan'), ('OLDPWD', '/home/aan'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1389'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/aan/simulasi-2027_ws/install:/home/aan/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aan'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/aan-HP-Laptop-14-em0xxx:@/tmp/.ICE-unix/1370,unix/aan-HP-Laptop-14-em0xxx:/tmp/.ICE-unix/1370'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/efe82c22_1141_4782_b061_40f5acbfc1d6'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.93'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aan/simulasi-2027_ws/install/tr_controller:/home/aan/simulasi-2027_ws/install/robocon_2027_webots:/home/aan/simulasi-2027_ws/install/robocon_2027_description:/home/aan/ros2_ws/install/turtle_draw:/home/aan/ros2_ws/install/turtle_control:/home/aan/ros2_ws/install/my_robot_description:/home/aan/ros2_ws/install/cpp_pubsub:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aan/simulasi-2027_ws/build/tr_controller'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/aan/simulasi-2027_ws/install/robocon_2027_webots/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aan/simulasi-2027_ws/install/tr_controller:/home/aan/simulasi-2027_ws/install/robocon_2027_description:/home/aan/ros2_ws/install/turtle_draw:/home/aan/ros2_ws/install/turtle_control:/home/aan/ros2_ws/install/my_robot_description:/home/aan/ros2_ws/install/cpp_pubsub:/home/aan/simulasi-2027_ws/install/robocon_2027_webots:/opt/ros/humble')]), 'shell': False}
+[12.132511] (tr_controller) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[12.133002] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/lib/tr_controller/controller\n'}
+[12.133184] (tr_controller) StdoutLine: {'line': b'-- Installing: /home/aan/simulasi-2027_ws/install/tr_controller/lib/tr_controller/global_controller\n'}
+[12.142768] (tr_controller) StdoutLine: {'line': b'-- Set runtime path of "/home/aan/simulasi-2027_ws/install/tr_controller/lib/tr_controller/global_controller" to ""\n'}
+[12.143163] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/ament_index/resource_index/package_run_dependencies/tr_controller\n'}
+[12.143256] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/ament_index/resource_index/parent_prefix_path/tr_controller\n'}
+[12.143373] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/environment/ament_prefix_path.sh\n'}
+[12.143452] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/environment/ament_prefix_path.dsv\n'}
+[12.143518] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/environment/path.sh\n'}
+[12.143590] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/environment/path.dsv\n'}
+[12.143674] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/local_setup.bash\n'}
+[12.143756] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/local_setup.sh\n'}
+[12.143873] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/local_setup.zsh\n'}
+[12.143964] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/local_setup.dsv\n'}
+[12.144042] (tr_controller) StdoutLine: {'line': b'-- Installing: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/package.dsv\n'}
+[12.144111] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/ament_index/resource_index/packages/tr_controller\n'}
+[12.144178] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/cmake/tr_controllerConfig.cmake\n'}
+[12.144246] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/cmake/tr_controllerConfig-version.cmake\n'}
+[12.144313] (tr_controller) StdoutLine: {'line': b'-- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/package.xml\n'}
+[12.147255] (tr_controller) CommandEnded: {'returncode': 0}
+[12.160264] (-) TimerEvent: {}
+[12.165786] (tr_controller) JobEnded: {'identifier': 'tr_controller', 'rc': 0}
+[12.166674] (-) EventReactorShutdown: {}

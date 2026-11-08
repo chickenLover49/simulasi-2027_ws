@@ -1,0 +1,14 @@
+{
+    "ROS2.distro": "humble",
+    "cmake.sourceDirectory": "/home/aan/simulasi-2027_ws/src/tr_controller",
+    "python.autoComplete.extraPaths": [
+        "/home/aan/simulasi-2027_ws/install/robocon_2027_webots/lib/python3.10/site-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/aan/simulasi-2027_ws/install/robocon_2027_webots/lib/python3.10/site-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ]
+}

@@ -1,0 +1,26 @@
+[0.295s] Invoking command in '/home/aan/simulasi-2027_ws/build/tr_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aan/simulasi-2027_ws/install/robocon_2027_webots:/opt/ros/humble /usr/bin/cmake --build /home/aan/simulasi-2027_ws/build/tr_controller -- -j8 -l8
+[0.354s] [35m[1mConsolidate compiler generated dependencies of target controller[0m
+[0.393s] [ 50%] [32mBuilding CXX object CMakeFiles/controller.dir/src/tr_controller.cpp.o[0m
+[5.170s] [100%] [32m[1mLinking CXX executable controller[0m
+[5.469s] [100%] Built target controller
+[5.490s] Invoked command in '/home/aan/simulasi-2027_ws/build/tr_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aan/simulasi-2027_ws/install/robocon_2027_webots:/opt/ros/humble /usr/bin/cmake --build /home/aan/simulasi-2027_ws/build/tr_controller -- -j8 -l8
+[5.493s] Invoking command in '/home/aan/simulasi-2027_ws/build/tr_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aan/simulasi-2027_ws/install/robocon_2027_webots:/opt/ros/humble /usr/bin/cmake --install /home/aan/simulasi-2027_ws/build/tr_controller
+[5.504s] -- Install configuration: ""
+[5.505s] -- Installing: /home/aan/simulasi-2027_ws/install/tr_controller/lib/tr_controller/controller
+[5.507s] -- Set runtime path of "/home/aan/simulasi-2027_ws/install/tr_controller/lib/tr_controller/controller" to ""
+[5.509s] -- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/ament_index/resource_index/package_run_dependencies/tr_controller
+[5.509s] -- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/ament_index/resource_index/parent_prefix_path/tr_controller
+[5.510s] -- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/environment/ament_prefix_path.sh
+[5.510s] -- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/environment/ament_prefix_path.dsv
+[5.510s] -- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/environment/path.sh
+[5.510s] -- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/environment/path.dsv
+[5.510s] -- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/local_setup.bash
+[5.510s] -- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/local_setup.sh
+[5.510s] -- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/local_setup.zsh
+[5.511s] -- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/local_setup.dsv
+[5.511s] -- Installing: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/package.dsv
+[5.511s] -- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/ament_index/resource_index/packages/tr_controller
+[5.511s] -- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/cmake/tr_controllerConfig.cmake
+[5.511s] -- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/cmake/tr_controllerConfig-version.cmake
+[5.511s] -- Up-to-date: /home/aan/simulasi-2027_ws/install/tr_controller/share/tr_controller/package.xml
+[5.515s] Invoked command in '/home/aan/simulasi-2027_ws/build/tr_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aan/simulasi-2027_ws/install/robocon_2027_webots:/opt/ros/humble /usr/bin/cmake --install /home/aan/simulasi-2027_ws/build/tr_controller
