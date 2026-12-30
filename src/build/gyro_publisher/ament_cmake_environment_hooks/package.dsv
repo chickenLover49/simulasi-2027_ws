@@ -1,4 +1,0 @@
-source;share/gyro_publisher/local_setup.bash
-source;share/gyro_publisher/local_setup.dsv
-source;share/gyro_publisher/local_setup.sh
-source;share/gyro_publisher/local_setup.zsh
