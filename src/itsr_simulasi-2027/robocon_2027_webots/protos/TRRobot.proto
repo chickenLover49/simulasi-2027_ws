@@ -21,17 +21,55 @@ PROTO TRRobot [
       Gyro {
         name "gyro_sensor"
         children [
-          Shape{
-            appearance PBRAppearance {
-              baseColor 1 0.65 0
-              roughness 0.7
-              metalness 0
-            }
-            geometry Box {
-              size 0.1 0.1 0.15
+          Pose {
+            translation 0 0 0.065
+            children [
+              Shape{
+                appearance PBRAppearance {
+                baseColor 1 0.65 0
+                roughness 0.7
+                metalness 0
+                }
+                geometry Box {
+                size 0.2 0.2 0.03
             }
           }
+            ]
+          }
         ]
+      }
+
+      # ====================================================
+      # CAMERA
+      # ====================================================
+
+      HingeJoint {
+        jointParameters HingeJointParameters {
+          anchor 0 0 0.1
+          axis 0 0 1
+          dampingConstant 0.1
+          staticFriction 0
+        }
+
+        endPoint Solid {
+          translation 0 0 0.1
+          axis 0 0 1 0
+
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.03 0.03 0.03
+                roughness 1
+                metalness 0
+              }
+              geometry Box {
+                size 0.1 0.1 0.2
+              }
+            }
+          ]
+
+          name "CAM"
+        }
       }
 
       # =====================================================

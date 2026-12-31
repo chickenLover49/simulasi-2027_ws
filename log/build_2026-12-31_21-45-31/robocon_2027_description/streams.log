@@ -1,0 +1,6 @@
+[0.025s] Invoking command in '/home/aan/FP_Robocon/simulasi-2027_ws/build/robocon_2027_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aan/FP_Robocon/simulasi-2027_ws/install/robocon_2027_webots:/opt/ros/humble /usr/bin/cmake --build /home/aan/FP_Robocon/simulasi-2027_ws/build/robocon_2027_description -- -j8 -l8
+[0.288s] [0mCMake Error: The current CMakeCache.txt directory /home/aan/FP_Robocon/simulasi-2027_ws/build/robocon_2027_description/CMakeCache.txt is different than the directory /home/aan/simulasi-2027_ws/build/robocon_2027_description where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m
+[0.288s] [0mCMake Error: The source directory "/home/aan/simulasi-2027_ws/src/itsr_simulasi-2027/robocon_2027_description" does not exist.
+[0.288s] Specify --help for usage, or press the help button on the CMake GUI.[0m
+[0.288s] gmake: *** [Makefile:226: cmake_check_build_system] Error 1
+[0.292s] Invoked command in '/home/aan/FP_Robocon/simulasi-2027_ws/build/robocon_2027_description' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aan/FP_Robocon/simulasi-2027_ws/install/robocon_2027_webots:/opt/ros/humble /usr/bin/cmake --build /home/aan/FP_Robocon/simulasi-2027_ws/build/robocon_2027_description -- -j8 -l8
